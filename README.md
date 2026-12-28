@@ -225,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0627-swap-sex-of-employees](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0627-swap-sex-of-employees) |
 | [1075-project-employees-i](https://github.com/ypjuri1728/leetCode-Daily/tree/master/1075-project-employees-i) |
 | [1148-article-views-i](https://github.com/ypjuri1728/leetCode-Daily/tree/master/1148-article-views-i) |
+| [1378-replace-employee-id-with-the-unique-identifier](https://github.com/ypjuri1728/leetCode-Daily/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1393-capital-gainloss](https://github.com/ypjuri1728/leetCode-Daily/tree/master/1393-capital-gainloss) |
 | [1527-patients-with-a-condition](https://github.com/ypjuri1728/leetCode-Daily/tree/master/1527-patients-with-a-condition) |
 | [1633-percentage-of-users-attended-a-contest](https://github.com/ypjuri1728/leetCode-Daily/tree/master/1633-percentage-of-users-attended-a-contest) |
