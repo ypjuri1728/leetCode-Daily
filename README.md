@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0231-power-of-two) |
+| [0258-add-digits](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0326-power-of-three) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/ypjuri1728/leetCode-Daily/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -14,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0258-add-digits) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/ypjuri1728/leetCode-Daily/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Array
 |  |
@@ -208,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0258-add-digits) |
 | [0844-backspace-string-compare](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0844-backspace-string-compare) |
 | [0867-transpose-matrix](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0867-transpose-matrix) |
 | [1929-concatenation-of-array](https://github.com/ypjuri1728/leetCode-Daily/tree/master/1929-concatenation-of-array) |
