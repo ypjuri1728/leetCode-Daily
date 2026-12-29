@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0326-power-of-three) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/ypjuri1728/leetCode-Daily/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/ypjuri1728/leetCode-Daily/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/ypjuri1728/leetCode-Daily/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Number Theory
 |  |
@@ -318,6 +319,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0268-missing-number) |
 | [0461-hamming-distance](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0461-hamming-distance) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/ypjuri1728/leetCode-Daily/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Divide and Conquer
 |  |
 | ------- |
