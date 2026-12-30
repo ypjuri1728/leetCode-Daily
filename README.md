@@ -173,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0397-integer-replacement](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0397-integer-replacement) |
 | [0410-split-array-largest-sum](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0410-split-array-largest-sum) |
 | [0611-valid-triangle-number](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0611-valid-triangle-number) |
 | [0680-valid-palindrome-ii](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0680-valid-palindrome-ii) |
@@ -188,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0005-longest-palindromic-substring) |
 | [0042-trapping-rain-water](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0042-trapping-rain-water) |
+| [0397-integer-replacement](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0397-integer-replacement) |
 | [0410-split-array-largest-sum](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0410-split-array-largest-sum) |
 | [0647-palindromic-substrings](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0647-palindromic-substrings) |
 ## Sorting
@@ -318,6 +320,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0201-bitwise-and-of-numbers-range](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0201-bitwise-and-of-numbers-range) |
 | [0231-power-of-two](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0268-missing-number) |
+| [0397-integer-replacement](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0397-integer-replacement) |
 | [0461-hamming-distance](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0461-hamming-distance) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/ypjuri1728/leetCode-Daily/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Divide and Conquer
@@ -385,4 +388,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0090-subsets-ii) |
 | [0216-combination-sum-iii](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0216-combination-sum-iii) |
+## Memoization
+|  |
+| ------- |
+| [0397-integer-replacement](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0397-integer-replacement) |
 <!---LeetCode Topics End-->
