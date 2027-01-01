@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0454-4sum-ii](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0454-4sum-ii) |
 | [0485-max-consecutive-ones](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0485-max-consecutive-ones) |
+| [0498-diagonal-traverse](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0498-diagonal-traverse) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0540-single-element-in-a-sorted-array](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0540-single-element-in-a-sorted-array) |
 | [0611-valid-triangle-number](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0611-valid-triangle-number) |
@@ -214,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0258-add-digits) |
+| [0498-diagonal-traverse](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0498-diagonal-traverse) |
 | [0844-backspace-string-compare](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0844-backspace-string-compare) |
 | [0867-transpose-matrix](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0867-transpose-matrix) |
 | [1929-concatenation-of-array](https://github.com/ypjuri1728/leetCode-Daily/tree/master/1929-concatenation-of-array) |
@@ -286,6 +288,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0074-search-a-2d-matrix) |
+| [0498-diagonal-traverse](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0498-diagonal-traverse) |
 | [0867-transpose-matrix](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0867-transpose-matrix) |
 ## Ternary Search
 |  |
