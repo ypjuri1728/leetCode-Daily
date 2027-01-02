@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0454-4sum-ii](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0454-4sum-ii) |
 | [0485-max-consecutive-ones](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0485-max-consecutive-ones) |
+| [0494-target-sum](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0494-target-sum) |
 | [0498-diagonal-traverse](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0498-diagonal-traverse) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0540-single-element-in-a-sorted-array](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0540-single-element-in-a-sorted-array) |
@@ -192,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0042-trapping-rain-water) |
 | [0397-integer-replacement](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0397-integer-replacement) |
 | [0410-split-array-largest-sum](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0410-split-array-largest-sum) |
+| [0494-target-sum](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0494-target-sum) |
 | [0647-palindromic-substrings](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0647-palindromic-substrings) |
 ## Sorting
 |  |
@@ -391,8 +393,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0090-subsets-ii) |
 | [0216-combination-sum-iii](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0216-combination-sum-iii) |
+| [0494-target-sum](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0494-target-sum) |
 ## Memoization
 |  |
 | ------- |
 | [0397-integer-replacement](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0397-integer-replacement) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0494-target-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/ypjuri1728/leetCode-Daily/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
